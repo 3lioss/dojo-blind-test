@@ -49,3 +49,11 @@
     transform: rotate(360deg);
   }
 }
+
+.App-score {
+  font-weight: bold;
+}
+
+.App-error {
+  color: #c0392b;
+}
