@@ -1,6 +1,8 @@
-import { mkdir, writeFile } from "fs/promises";
+import { mkdir, readFile, writeFile } from "fs/promises";
 
-import openapi from "../openapi.json" assert { type: 'json' };
+const openapi = JSON.parse(
+  await readFile(new URL("../openapi.json", import.meta.url), "utf-8")
+);
 
 const targetDirectory = "src/lib/spotify/model";
 
